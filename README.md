@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 
 <h3 align="">About me</h3>
 
-Hey, I'm Ivan! I'm a Python engineer from Russia 🇷🇺 
+Hey, I'm Ivan! I'm a Python engineer 🐍
 
 ### My stack
 
