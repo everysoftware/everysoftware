@@ -1,0 +1,21 @@
+README.md
+  s_787b24a0dbc755::t_51af5770cb80f8 2,6,16-21,24-40,69,73-77
+assets/terminal.svg
+  s_787b24a0dbc755::t_5405b9e22b4212 2,9-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "8e1d77a83f30a32a3c33b44faa2f4a763d5a742f",
+  "prompts": {},
+  "sessions": {
+    "s_787b24a0dbc755": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23112-0d03-7670-a140-8b40f73576ac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
