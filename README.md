@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Ivan Stasevich — Python Backend Developer. APIs, Identity and Access, Observability." />
+  <img src="assets/terminal.svg" width="100%" alt="Ivan Stasevich — Senior Python Developer. Fintech, high-load systems, Identity and Access." />
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/evsoft/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logoColor=white" alt="LinkedIn profile" /></a>
   <a href="https://taplink.cc/evsoft"><img src="https://img.shields.io/badge/Find_me-58a6ff?style=for-the-badge&amp;logo=linktree&amp;logoColor=0d1117" alt="Links and contacts" /></a>
   <a href="https://github.com/everysoftware?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_projects-21262d?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my projects" /></a>
 </p>
@@ -12,13 +13,30 @@
 ```python
 class Ivan:
     handle = "everysoftware"
-    focus = ("Python backend", "APIs", "developer tooling")
-    building = {
-        "FastID": "Identity & Access Management with FastAPI",
-        "Benchmarks": "Putting IAM solutions under load",
-    }
-    interests = ["async Python", "observability", "software design"]
+    role = "Senior Python Developer"
+    experience = "5+ years"
+    domains = ("fintech", "blockchain analytics", "identity & access")
+    focus = ("async Python", "microservices", "high-load systems")
+    building = "FastID — open-source Identity & Access Management"
+    beyond_code = ("architecture", "mentoring", "engineering practices")
 ```
+
+### `~ $ cat experience.log`
+
+- **Fingular · Senior Python Developer · 2025–2026** — payment systems in international fintech, microservice architecture, explicit transaction management and engineering practices. Mentored developers and helped grow the team.
+- **AML Crypto · Python Developer · 2022–2025** — blockchain analytics, large-scale address labeling, data ingestion pipelines and transaction monitoring. Owned services from requirements and architecture through deployment and maintenance.
+- **Dim-S Software · Python Developer · 2021–2022** — developer tooling, reverse engineering and integrations with native APIs.
+
+🎓 **BSc in Software Engineering, HSE University** · 2018–2022<br />
+🌍 **Russian** — native · **English** — C1
+
+### `~ $ curl fastid/about`
+
+I build **[FastID](https://github.com/everysoftware/fastid)**, an open-source IAM platform powered by FastAPI: OAuth 2.0 / OpenID Connect, SSO, RBAC, OTP and external identity providers.
+
+The ecosystem includes a **[Python SDK](https://github.com/everysoftware/fastid-client)**, OpenTelemetry-based observability and **[load-testing benchmarks](https://github.com/everysoftware/fastid-benchmark)** against Keycloak and Authentik.
+
+[Explore the documentation →](https://everysoftware.github.io/fastid/)
 
 ### `~ $ ls featured/`
 
@@ -48,10 +66,15 @@ class Ivan:
 ![Kafka](https://img.shields.io/badge/Kafka-161b22?style=flat-square&logo=apachekafka)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-161b22?style=flat-square&logo=rabbitmq&logoColor=FF6600)
 ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=326CE5)
 ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=FCC624)
 ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032)
 
-**Observability**
+**Quality & observability**
+
+![pytest](https://img.shields.io/badge/pytest-161b22?style=flat-square&logo=pytest&logoColor=0A9EDC)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-161b22?style=flat-square&logo=gitlab&logoColor=FC6D26)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-161b22?style=flat-square&logo=opentelemetry&logoColor=F5A800)
 
 ![Prometheus](https://img.shields.io/badge/Prometheus-161b22?style=flat-square&logo=prometheus&logoColor=E6522C)
 ![Grafana](https://img.shields.io/badge/Grafana-161b22?style=flat-square&logo=grafana&logoColor=F46800)
