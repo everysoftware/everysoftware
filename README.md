@@ -98,6 +98,9 @@ The ecosystem includes a **[Python SDK](https://github.com/everysoftware/fastid-
 ![Poetry](https://img.shields.io/badge/Poetry-161b22?style=flat-square&logo=poetry&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-161b22?style=flat-square&logo=uv&logoColor=white)
 
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-161b22?style=flat-square&logo=docker&logoColor=white)
+![Docker Buildx](https://img.shields.io/badge/Docker_Buildx-161b22?style=flat-square&logo=docker&logoColor=white)
+
 **Testing & performance**
 
 ![pytest](https://img.shields.io/badge/pytest-161b22?style=flat-square&logo=pytest&logoColor=white)
@@ -127,6 +130,8 @@ The ecosystem includes a **[Python SDK](https://github.com/everysoftware/fastid-
 ![Argon2](https://img.shields.io/badge/Argon2-161b22?style=flat-square)
 ![bcrypt](https://img.shields.io/badge/bcrypt-161b22?style=flat-square)
 
+![JWT](https://img.shields.io/badge/JWT-161b22?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
 **Architecture & security**
 
 Microservices · High-load systems · DDD · REST APIs · OAuth 2.0 · OpenID Connect · JWT · SSO · RBAC · OTP · OOP · SOLID
@@ -146,6 +151,8 @@ Microservices · High-load systems · DDD · REST APIs · OAuth 2.0 · OpenID Co
 ![Mailpit](https://img.shields.io/badge/Mailpit-161b22?style=flat-square)
 ![SMTP](https://img.shields.io/badge/SMTP-161b22?style=flat-square)
 
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=white)
+
 <details>
 <summary>🧰 More tools & engineering experience</summary>
 
@@ -157,12 +164,16 @@ Microservices · High-load systems · DDD · REST APIs · OAuth 2.0 · OpenID Co
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-161b22?style=flat-square&logo=matplotlib&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-161b22?style=flat-square)
 
-**AI & speech integrations**
+**AI, APIs & speech integrations**
 
 ![GigaChat API](https://img.shields.io/badge/GigaChat_API-161b22?style=flat-square)
 ![Vosk](https://img.shields.io/badge/Vosk-161b22?style=flat-square)
 ![SpeechRecognition](https://img.shields.io/badge/SpeechRecognition-161b22?style=flat-square)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-161b22?style=flat-square&logo=ffmpeg&logoColor=white)
+
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-161b22?style=flat-square)
+![Gemini API](https://img.shields.io/badge/Gemini_API-161b22?style=flat-square&logo=googlegemini&logoColor=white)
+![Google Drive API](https://img.shields.io/badge/Google_Drive_API-161b22?style=flat-square&logo=googledrive&logoColor=white)
 
 **AI-assisted development**
 
@@ -170,6 +181,11 @@ Microservices · High-load systems · DDD · REST APIs · OAuth 2.0 · OpenID Co
 ![Codex](https://img.shields.io/badge/Codex-161b22?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-161b22?style=flat-square)
 ![Cursor](https://img.shields.io/badge/Cursor-161b22?style=flat-square)
+
+**Desktop & packaging**
+
+![PyInstaller](https://img.shields.io/badge/PyInstaller-161b22?style=flat-square)
+![Tkinter](https://img.shields.io/badge/Tkinter-161b22?style=flat-square&logo=python&logoColor=white)
 
 **Earlier experience**
 
