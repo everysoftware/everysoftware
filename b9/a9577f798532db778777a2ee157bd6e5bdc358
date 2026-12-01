@@ -1,0 +1,19 @@
+README.md
+  s_787b24a0dbc755::t_ad8bce6338c670 62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b9a9577f798532db778777a2ee157bd6e5bdc358",
+  "prompts": {},
+  "sessions": {
+    "s_787b24a0dbc755": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23112-0d03-7670-a140-8b40f73576ac",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
