@@ -21,15 +21,6 @@ class Ivan:
     beyond_code = ("architecture", "mentoring", "engineering practices")
 ```
 
-### `~ $ cat experience.log`
-
-- **Fingular · Senior Python Developer · 2025–2026** — payment systems in international fintech, microservice architecture, explicit transaction management and engineering practices. Mentored developers and helped grow the team.
-- **AML Crypto · Python Developer · 2022–2025** — blockchain analytics, large-scale address labeling, data ingestion pipelines and transaction monitoring. Owned services from requirements and architecture through deployment and maintenance.
-- **Dim-S Software · Python Developer · 2021–2022** — developer tooling, reverse engineering and integrations with native APIs.
-
-🎓 **BSc in Software Engineering, HSE University** · 2018–2022<br />
-🌍 **Russian** — native · **English** — C1
-
 ### `~ $ curl fastid/about`
 
 I build **[FastID](https://github.com/everysoftware/fastid)**, an open-source IAM platform powered by FastAPI: OAuth 2.0 / OpenID Connect, SSO, RBAC, OTP and external identity providers.
