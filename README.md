@@ -125,9 +125,6 @@ Microservices · High-load systems · REST APIs · DDD · OAuth 2.0 · OpenID Co
 
 ![Google Drive API](https://img.shields.io/badge/Google_Drive_API-161b22?style=flat-square&logo=googledrive&logoColor=white)
 ![Google Sheets API](https://img.shields.io/badge/Google_Sheets_API-161b22?style=flat-square&logo=googlesheets&logoColor=white)
-![Google Cloud reCAPTCHA Enterprise](https://img.shields.io/badge/Google_Cloud_reCAPTCHA_Enterprise-161b22?style=flat-square&logo=googlecloud&logoColor=white)
-![Firebase Cloud Messaging](https://img.shields.io/badge/Firebase_Cloud_Messaging-161b22?style=flat-square&logo=firebase&logoColor=white)
-![Microsoft Graph API](https://img.shields.io/badge/Microsoft_Graph_API-161b22?style=flat-square)
 
 **Observability**
 
@@ -158,7 +155,6 @@ Microservices · High-load systems · REST APIs · DDD · OAuth 2.0 · OpenID Co
 ![pytest-cov](https://img.shields.io/badge/pytest--cov-161b22?style=flat-square)
 ![Coverage.py](https://img.shields.io/badge/Coverage.py-161b22?style=flat-square)
 ![Faker](https://img.shields.io/badge/Faker-161b22?style=flat-square)
-![freezegun](https://img.shields.io/badge/freezegun-161b22?style=flat-square)
 
 **Security & cryptography**
 
