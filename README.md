@@ -59,6 +59,7 @@ The ecosystem includes a **[Python SDK](https://github.com/everysoftware/fastid-
 ![Redis](https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=FF4438)
 ![TiDB](https://img.shields.io/badge/TiDB-161b22?style=flat-square)
 ![Neo4j](https://img.shields.io/badge/Neo4j-161b22?style=flat-square&logo=neo4j&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-161b22?style=flat-square&logo=minio&logoColor=C72E49)
 ![S3](https://img.shields.io/badge/S3-161b22?style=flat-square)
 
 **Messaging & background jobs**
