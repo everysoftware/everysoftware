@@ -21,23 +21,4 @@ I’ve been building open-source software since 2015, starting with developer to
 
 ## Technical skills
 
-![Python](https://img.shields.io/badge/Python-306998?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-007D70?style=flat&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-B82639?style=flat&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-282C34?style=flat&logo=apachekafka&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0969C3?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-3262CB?style=flat&logo=kubernetes&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-84500B?style=flat&logo=opentelemetry&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-A51D63?style=flat&logo=pydantic&logoColor=white)
-![uv](https://img.shields.io/badge/uv-5E3CAD?style=flat&logo=uv&logoColor=white)
-![Ruff](https://img.shields.io/badge/Ruff-456300?style=flat&logo=ruff&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-18678D?style=flat&logo=pytest&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-9A2634?style=flat&logo=sqlalchemy&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-AD411F?style=flat&logo=prometheus&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-275A9F?style=flat&logo=githubactions&logoColor=white)
-![asyncio](https://img.shields.io/badge/asyncio-306998?style=flat&logo=python&logoColor=white)
-![Alembic](https://img.shields.io/badge/Alembic-7E3055?style=flat)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-0969C3?style=flat&logo=docker&logoColor=white)
-
-[See more](./TECH_STACK.md)
+![Python](https://img.shields.io/badge/Python-306998?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-007D70?style=flat&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-B82639?style=flat&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-282C34?style=flat&logo=apachekafka&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-0969C3?style=flat&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-3262CB?style=flat&logo=kubernetes&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-84500B?style=flat&logo=opentelemetry&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-A51D63?style=flat&logo=pydantic&logoColor=white) ![uv](https://img.shields.io/badge/uv-5E3CAD?style=flat&logo=uv&logoColor=white) ![Ruff](https://img.shields.io/badge/Ruff-456300?style=flat&logo=ruff&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-18678D?style=flat&logo=pytest&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-9A2634?style=flat&logo=sqlalchemy&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-AD411F?style=flat&logo=prometheus&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-275A9F?style=flat&logo=githubactions&logoColor=white) ![asyncio](https://img.shields.io/badge/asyncio-306998?style=flat&logo=python&logoColor=white) ![Alembic](https://img.shields.io/badge/Alembic-7E3055?style=flat) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-0969C3?style=flat&logo=docker&logoColor=white) [![See more](https://img.shields.io/badge/See%20more%20%E2%86%92-2860B9?style=flat)](./TECH_STACK.md)
