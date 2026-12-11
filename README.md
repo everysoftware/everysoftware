@@ -10,34 +10,34 @@
 
 I’ve spent 5+ years building asynchronous Python services for payments, blockchain analytics, and identity and access management.
 
-I build **[FastID](https://github.com/everysoftware/fastid)**, an open-source identity provider you can self-host with Docker Compose. It brings OAuth 2.0 and OpenID Connect sign-in, passkeys, and TOTP-based MFA to your apps. The admin panel lets you manage roles and custom permissions, connect social and custom login providers, and update branding without restarting.
+## Selected projects
 
-[![FastID documentation](https://img.shields.io/badge/Docs-FastID-147D72?style=for-the-badge&labelColor=505050&logo=readthedocs&logoColor=white)](https://fastid.tizerva.com/)
-[![Live demo](https://img.shields.io/badge/Try-Live%20Demo-7552EF?style=for-the-badge&labelColor=505050)](https://getfastid.tizerva.com)
-[![OAuth playground](https://img.shields.io/badge/OAuth-Playground-275C83?style=for-the-badge&labelColor=505050)](https://playfastid.tizerva.com)  
-[![Latest FastID release](https://img.shields.io/badge/GitHub-Latest%20Release-30363D?style=for-the-badge&labelColor=505050&logo=github&logoColor=white)](https://github.com/everysoftware/fastid/releases/latest)
-[![Python SDK](https://img.shields.io/badge/SDK-Python-275C83?style=for-the-badge&labelColor=505050&logo=python&logoColor=white)](https://github.com/everysoftware/fastid-client)
-[![Performance benchmarks](https://img.shields.io/badge/FastID-Benchmarks-52677B?style=for-the-badge&labelColor=505050)](https://fastid.tizerva.com/performance/)
+- **[FastID](https://github.com/everysoftware/fastid)** — a self-hosted identity provider with OAuth 2.0, OpenID Connect, passkeys, TOTP-based MFA, and an admin panel for roles, login providers, and branding.
 
-I also share Python examples for software design, algorithms, and backend development.
+  [![FastID documentation](https://img.shields.io/badge/Docs-FastID-147D72?style=for-the-badge&labelColor=505050&logo=readthedocs&logoColor=white)](https://fastid.tizerva.com/)
+  [![Live demo](https://img.shields.io/badge/Try-Live%20Demo-7552EF?style=for-the-badge&labelColor=505050)](https://getfastid.tizerva.com)
+  [![OAuth playground](https://img.shields.io/badge/OAuth-Playground-275C83?style=for-the-badge&labelColor=505050)](https://playfastid.tizerva.com)  
+  [![Latest FastID release](https://img.shields.io/badge/GitHub-Latest%20Release-30363D?style=for-the-badge&labelColor=505050&logo=github&logoColor=white)](https://github.com/everysoftware/fastid/releases/latest)
+  [![Python SDK](https://img.shields.io/badge/SDK-Python-275C83?style=for-the-badge&labelColor=505050&logo=python&logoColor=white)](https://github.com/everysoftware/fastid-client)
+  [![Performance benchmarks](https://img.shields.io/badge/FastID-Benchmarks-52677B?style=for-the-badge&labelColor=505050)](https://fastid.tizerva.com/performance/)
 
-[![Design Patterns](https://img.shields.io/badge/Python-Design%20Patterns-52677B?style=for-the-badge&labelColor=505050&logo=python&logoColor=white)](https://github.com/everysoftware/design-patterns)
-[![DSA Notebook](https://img.shields.io/badge/Python-DSA%20Notebook-52677B?style=for-the-badge&labelColor=505050&logo=python&logoColor=white)](https://github.com/everysoftware/dsa-notebook)
-[![Netflix FastAPI Template](https://img.shields.io/badge/FastAPI-Netflix%20Template-147D72?style=for-the-badge&labelColor=505050&logo=fastapi&logoColor=white)](https://github.com/everysoftware/netflix-fastapi-template)
+- **[Design Patterns](https://github.com/everysoftware/design-patterns)** — Python examples of design principles, GoF patterns, and enterprise and concurrency patterns.
+- **[DSA Notebook](https://github.com/everysoftware/dsa-notebook)** — data structures, algorithms, and interview problems with explanations and Python solutions.
+- **[Netflix FastAPI Template](https://github.com/everysoftware/netflix-fastapi-template)** — an example streaming-service backend with PostgreSQL, Redis, and JWT authentication.
 
-### Tech stack
+## Technical skills
 
-![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=ffd343)
-![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Redis](https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=FF4438)
-![Kafka](https://img.shields.io/badge/Kafka-161b22?style=flat-square&logo=apachekafka&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=326CE5)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-161b22?style=flat-square&logo=opentelemetry&logoColor=F5A800)
-![Pydantic](https://img.shields.io/badge/Pydantic-161b22?style=flat-square&logo=pydantic&logoColor=white)
-![uv](https://img.shields.io/badge/uv-161b22?style=flat-square&logo=uv&logoColor=white)
-![Ruff](https://img.shields.io/badge/Ruff-161b22?style=flat-square&logo=ruff&logoColor=D7FF64)
-![pytest](https://img.shields.io/badge/pytest-161b22?style=flat-square&logo=pytest&logoColor=white)
+![Python](https://img.shields.io/badge/Python-306998?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-007D70?style=flat&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-B82639?style=flat&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-282C34?style=flat&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0969C3?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-3262CB?style=flat&logo=kubernetes&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-84500B?style=flat&logo=opentelemetry&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-A51D63?style=flat&logo=pydantic&logoColor=white)
+![uv](https://img.shields.io/badge/uv-5E3CAD?style=flat&logo=uv&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-456300?style=flat&logo=ruff&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-18678D?style=flat&logo=pytest&logoColor=white)
 
 [![Full technology stack](https://img.shields.io/badge/Tech%20stack-Full%20list-147D72?style=for-the-badge&labelColor=505050)](./TECH_STACK.md)
