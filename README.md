@@ -3,27 +3,19 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/evsoft/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logoColor=white" alt="LinkedIn profile" /></a>
-  <a href="https://taplink.cc/evsoft"><img src="https://img.shields.io/badge/Find_me-58a6ff?style=for-the-badge&amp;logo=linktree&amp;logoColor=0d1117" alt="Links and contacts" /></a>
-  <a href="https://github.com/everysoftware?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_projects-21262d?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my projects" /></a>
+  <a href="https://www.linkedin.com/in/evsoft/">LinkedIn</a> ·
+  <a href="https://taplink.cc/evsoft">Contact</a>
 </p>
 
-### About
+I’ve spent 5+ years building asynchronous Python services for payments, blockchain analytics, and identity and access management.
 
-I’m a senior Python developer with 5+ years of experience building asynchronous services and high-load systems for fintech, blockchain analytics, and identity and access management.
+That work informs **[FastID](https://github.com/everysoftware/fastid)**, the open-source identity platform I build with FastAPI. It supports OAuth 2.0, OpenID Connect, SSO, and role-based access control.
 
-### FastID
+[FastID docs](https://everysoftware.github.io/fastid/) · [Python SDK](https://github.com/everysoftware/fastid-client) · [Benchmarks](https://github.com/everysoftware/fastid-benchmark)
 
-I build [FastID](https://github.com/everysoftware/fastid), an open-source identity and access management platform built with FastAPI. It supports OAuth 2.0, OpenID Connect, SSO, and role-based access control.
+My other projects cover monitoring and tracing with [FastAPI Observability](https://github.com/everysoftware/fastapi-observability) and backend development with the [Netflix FastAPI Template](https://github.com/everysoftware/netflix-fastapi-template). [All repositories →](https://github.com/everysoftware?tab=repositories)
 
-[Documentation](https://everysoftware.github.io/fastid/) · [Python SDK](https://github.com/everysoftware/fastid-client) · [Benchmarks against Keycloak and Authentik](https://github.com/everysoftware/fastid-benchmark)
-
-### Selected projects
-
-- [FastAPI Observability](https://github.com/everysoftware/fastapi-observability) — monitoring and tracing for FastAPI services.
-- [Netflix FastAPI Template](https://github.com/everysoftware/netflix-fastapi-template) — an example backend with PostgreSQL, Redis, and JWT authentication.
-
-### `~ $ echo $STACK`
+### Tech stack
 
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=ffd343)
 ![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688)
@@ -217,13 +209,3 @@ Mentoring · Code review · Hiring · Agile · Scrum · Algorithms & data struct
 Python · C / C++ · PHP · Delphi · WinAPI · Reverse engineering
 
 </details>
-
-### `~ $ play contributions.snake`
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/everysoftware/everysoftware/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/everysoftware/everysoftware/output/github-snake.svg" />
-  <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/everysoftware/everysoftware/output/github-snake.svg" width="100%" />
-</picture>
-
-<p align="center"><sub>Built with Python. Fueled by curiosity.</sub></p>
