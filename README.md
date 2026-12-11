@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/evsoft/"><img alt="LinkedIn" src="assets/linkedin-badge.svg" /></a>
-  <a href="https://taplink.cc/evsoft"><img alt="Support" src="assets/support-badge.svg" /></a>
-  <a href="https://getfastid.tizerva.com"><img alt="FastID live demo" src="https://img.shields.io/badge/FastID-Live%20Demo-007D70?style=for-the-badge&amp;labelColor=505050" /></a>
+  <a href="https://www.linkedin.com/in/evsoft/"><img alt="LinkedIn" src="assets/linkedin-badge.svg?v=2" width="102" height="28" /></a>
+  <a href="https://taplink.cc/evsoft"><img alt="Support" src="assets/support-badge.svg?v=2" width="100" height="28" /></a>
+  <a href="https://getfastid.tizerva.com"><img alt="FastID live demo" src="assets/fastid-demo-badge.svg" width="157" height="28" /></a>
 </p>
 
-I’ve spent 5+ years building asynchronous Python services for payments, blockchain analytics, and identity and access management.
+I’ve been building open-source software since 2015, starting with developer tools for Windows. That’s more than a decade of open-source work, from desktop tooling to FastID. For the past 5+ years, I’ve focused on asynchronous Python services for payments, blockchain analytics, and identity and access management.
 
 ## Selected projects
 
@@ -16,6 +16,9 @@ I’ve spent 5+ years building asynchronous Python services for payments, blockc
 - **[Design Patterns](https://github.com/everysoftware/design-patterns)** — Python examples of design principles, GoF patterns, and enterprise and concurrency patterns.
 - **[DSA Notebook](https://github.com/everysoftware/dsa-notebook)** — data structures, algorithms, and interview problems with explanations and Python solutions.
 - **[Netflix FastAPI Template](https://github.com/everysoftware/netflix-fastapi-template)** — an example streaming-service backend with PostgreSQL, Redis, and JWT authentication.
+
+- **[DevelStudio XL](https://github.com/every-soft/develstudio-xl)** (since 2018) — my unofficial update to Dmitry Zayceff’s PHP DevelStudio, an IDE for building Windows desktop apps in PHP. I extended the visual component library with Delphi controls, reworked parts of the IDE, and added a build option to bundle an app into a single executable. [Changelog](https://github.com/every-soft/develstudio-xl/blob/main/history.txt)
+- **DevelStudio AE** (2015–2017) — my earlier community build based on PHP DevelStudio 3.0 Beta 2. Across four public betas, I worked on the code editor, project backups, and build stability. Beta 4 added search and replace to the editor and an option to create backups manually. [Archived release notes](https://develstudio1.rssing.com/chan-13114384/all_p281.html#article5618)
 
 ## Technical skills
 
@@ -34,5 +37,8 @@ I’ve spent 5+ years building asynchronous Python services for payments, blockc
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-9A2634?style=flat&logo=sqlalchemy&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-AD411F?style=flat&logo=prometheus&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-275A9F?style=flat&logo=githubactions&logoColor=white)
+![asyncio](https://img.shields.io/badge/asyncio-306998?style=flat&logo=python&logoColor=white)
+![Alembic](https://img.shields.io/badge/Alembic-7E3055?style=flat)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-0969C3?style=flat&logo=docker&logoColor=white)
 
 [See more](./TECH_STACK.md)
