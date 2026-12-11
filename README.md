@@ -16,9 +16,8 @@ I’ve been building open-source software since 2015, starting with developer to
 - **[Design Patterns](https://github.com/everysoftware/design-patterns)** — Python examples of design principles, GoF patterns, and enterprise and concurrency patterns.
 - **[DSA Notebook](https://github.com/everysoftware/dsa-notebook)** — data structures, algorithms, and interview problems with explanations and Python solutions.
 - **[Netflix FastAPI Template](https://github.com/everysoftware/netflix-fastapi-template)** — an example streaming-service backend with PostgreSQL, Redis, and JWT authentication.
-
 - **[DevelStudio XL](https://github.com/every-soft/develstudio-xl)** (since 2018) — my unofficial update to Dmitry Zayceff’s PHP DevelStudio, an IDE for building Windows desktop apps in PHP. I extended the visual component library with Delphi controls, reworked parts of the IDE, and added a build option to bundle an app into a single executable. [Changelog](https://github.com/every-soft/develstudio-xl/blob/main/history.txt)
-- **DevelStudio AE** (2015–2017) — my earlier community build based on PHP DevelStudio 3.0 Beta 2. Across four public betas, I worked on the code editor, project backups, and build stability. Beta 4 added search and replace to the editor and an option to create backups manually. [Archived release notes](https://develstudio1.rssing.com/chan-13114384/all_p281.html#article5618)
+- **DevelStudio AE** (2015–2017) — my earlier community build based on PHP DevelStudio 3.0 Beta 2. Across four public betas, I worked on the code editor, project backups, and build stability. Beta 4 added search and replace to the editor and an option to create backups manually. [Archived release notes](https://develstudio1.rssing.com/chan-13114384/all_p281.html)
 
 ## Technical skills
 
