@@ -4,17 +4,20 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/evsoft/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ivan%20Stasevich-2860B9?style=for-the-badge&amp;labelColor=505050&amp;logo=linkedin&amp;logoColor=white" /></a>
-  <a href="https://taplink.cc/evsoft"><img alt="Contact" src="https://img.shields.io/badge/Contact-Taplink-7552EF?style=for-the-badge&amp;labelColor=505050&amp;logo=linktree&amp;logoColor=white" /></a>
+  <a href="https://taplink.cc/evsoft"><img alt="Support" src="https://img.shields.io/badge/Support-Taplink-7552EF?style=for-the-badge&amp;labelColor=505050&amp;logo=linktree&amp;logoColor=white" /></a>
   <a href="https://github.com/everysoftware?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/GitHub-Repositories-30363D?style=for-the-badge&amp;labelColor=505050&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
 I’ve spent 5+ years building asynchronous Python services for payments, blockchain analytics, and identity and access management.
 
-That work informs **[FastID](https://github.com/everysoftware/fastid)**, the open-source identity platform I build with FastAPI. It supports OAuth 2.0, OpenID Connect, SSO, and role-based access control.
+I build **[FastID](https://github.com/everysoftware/fastid)**, an open-source identity provider you can self-host with Docker Compose. It brings OAuth 2.0 and OpenID Connect sign-in, passkeys, and TOTP-based MFA to your apps. The admin panel lets you manage roles and custom permissions, connect social and custom login providers, and update branding without restarting.
 
-[![Documentation](https://img.shields.io/badge/Docs-FastID-147D72?style=for-the-badge&labelColor=505050&logo=readthedocs&logoColor=white)](https://everysoftware.github.io/fastid/)
+[![FastID documentation](https://img.shields.io/badge/Docs-FastID-147D72?style=for-the-badge&labelColor=505050&logo=readthedocs&logoColor=white)](https://fastid.tizerva.com/)
+[![Live demo](https://img.shields.io/badge/Try-Live%20Demo-7552EF?style=for-the-badge&labelColor=505050)](https://getfastid.tizerva.com)
+[![OAuth playground](https://img.shields.io/badge/OAuth-Playground-275C83?style=for-the-badge&labelColor=505050)](https://playfastid.tizerva.com)  
+[![Latest FastID release](https://img.shields.io/badge/GitHub-Latest%20Release-30363D?style=for-the-badge&labelColor=505050&logo=github&logoColor=white)](https://github.com/everysoftware/fastid/releases/latest)
 [![Python SDK](https://img.shields.io/badge/SDK-Python-275C83?style=for-the-badge&labelColor=505050&logo=python&logoColor=white)](https://github.com/everysoftware/fastid-client)
-[![Benchmarks](https://img.shields.io/badge/FastID-Benchmarks-52677B?style=for-the-badge&labelColor=505050)](https://github.com/everysoftware/fastid-benchmark)
+[![Performance benchmarks](https://img.shields.io/badge/FastID-Benchmarks-52677B?style=for-the-badge&labelColor=505050)](https://fastid.tizerva.com/performance/)
 
 I also share Python examples for software design, algorithms, and backend development.
 
