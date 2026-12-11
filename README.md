@@ -8,44 +8,20 @@
   <a href="https://github.com/everysoftware?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_projects-21262d?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my projects" /></a>
 </p>
 
-### `~ $ cat about.py`
+### About
 
-```python
-class Ivan:
-    handle = "everysoftware"
-    role = "Senior Python Developer"
-    experience = "5+ years"
-    domains = ("fintech", "blockchain analytics", "identity & access")
-    focus = ("async Python", "microservices", "high-load systems")
-    building = "FastID — open-source Identity & Access Management"
-    beyond_code = ("architecture", "mentoring", "engineering practices")
-```
+I’m a senior Python developer with 5+ years of experience building asynchronous services and high-load systems for fintech, blockchain analytics, and identity and access management.
 
-### `~ $ cat engineering.log`
+### FastID
 
-- **Payment backends** — payment-provider integrations, webhooks, transaction management and reconciliation.
-- **Event-driven systems** — asynchronous HTTP services, Kafka messaging, background processing and caching.
-- **Data-intensive applications** — blockchain analytics, address labeling, batch imports and streaming file processing.
-- **Production engineering** — observability, integration tests, API clients and shared asynchronous infrastructure libraries.
+I build [FastID](https://github.com/everysoftware/fastid), an open-source identity and access management platform built with FastAPI. It supports OAuth 2.0, OpenID Connect, SSO, and role-based access control.
 
-### `~ $ curl fastid/about`
+[Documentation](https://everysoftware.github.io/fastid/) · [Python SDK](https://github.com/everysoftware/fastid-client) · [Benchmarks against Keycloak and Authentik](https://github.com/everysoftware/fastid-benchmark)
 
-I build **[FastID](https://github.com/everysoftware/fastid)**, an open-source IAM platform powered by FastAPI: OAuth 2.0 / OpenID Connect, SSO, RBAC, OTP and external identity providers.
+### Selected projects
 
-The ecosystem includes a **[Python SDK](https://github.com/everysoftware/fastid-client)**, OpenTelemetry-based observability and **[load-testing benchmarks](https://github.com/everysoftware/fastid-benchmark)** against Keycloak and Authentik.
-
-[Explore the documentation →](https://everysoftware.github.io/fastid/)
-
-### `~ $ ls featured/`
-
-| Project | What’s inside |
-| :--- | :--- |
-| 🔐 **[FastID](https://github.com/everysoftware/fastid)** | Customizable Identity & Access Management with FastAPI, OAuth 2.0 and OpenID Connect. |
-| 🏎️ **[FastID Benchmark](https://github.com/everysoftware/fastid-benchmark)** | Load testing and benchmarks for FastID, Keycloak and Authentik. |
-| 🎬 **[Netflix FastAPI Template](https://github.com/everysoftware/netflix-fastapi-template)** | A Netflix-inspired backend template with PostgreSQL, Redis, JWT, admin and emails. |
-| 📡 **[FastAPI Observability](https://github.com/everysoftware/fastapi-observability)** | A monitoring and observability toolkit for FastAPI applications. |
-| 🤖 **[Aiogram Template](https://github.com/everysoftware/aiogram-template)** | A Telegram bot template with PostgreSQL, Redis and an admin panel. |
-| 🧩 **[Design Patterns](https://github.com/everysoftware/design-patterns)** | Python examples of GoF, enterprise, domain-driven design and concurrency patterns. |
+- [FastAPI Observability](https://github.com/everysoftware/fastapi-observability) — monitoring and tracing for FastAPI services.
+- [Netflix FastAPI Template](https://github.com/everysoftware/netflix-fastapi-template) — an example backend with PostgreSQL, Redis, and JWT authentication.
 
 ### `~ $ echo $STACK`
 
@@ -249,19 +225,5 @@ Python · C / C++ · PHP · Delphi · WinAPI · Reverse engineering
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/everysoftware/everysoftware/output/github-snake.svg" />
   <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/everysoftware/everysoftware/output/github-snake.svg" width="100%" />
 </picture>
-
-<details>
-<summary>🥚 There is always one more thing…</summary>
-<br />
-
-```console
-$ python -c "import this"
-Beautiful is better than ugly.
-Simple is better than complex.
-```
-
-A little reminder for the next pull request. 🐍
-
-</details>
 
 <p align="center"><sub>Built with Python. Fueled by curiosity.</sub></p>
