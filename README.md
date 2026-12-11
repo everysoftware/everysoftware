@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Ivan Stasevich — Python Backend Developer. Fintech, high-load systems, Identity and Access." />
+  <img src="assets/terminal-classic.svg" width="100%" alt="Ivan Stasevich — Python Backend Developer. Fintech, high-load systems, Identity and Access." />
 </p>
 
 <p align="center">

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<title id="title">Ivan Stasevich — Python Backend Developer</title>
+<desc id="desc">A dark terminal window introducing everysoftware. Python, FastAPI, identity and access, observability.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#172534"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#58a6ff" stroke-opacity=".06"/></pattern></defs>
+<rect width="1200" height="380" rx="18" fill="url(#bg)"/><rect width="1200" height="380" rx="18" fill="url(#grid)"/>
+<path d="M0 52H1200" stroke="#30363d"/><circle cx="30" cy="26" r="6" fill="#ff7b72"/><circle cx="52" cy="26" r="6" fill="#e3b341"/><circle cx="74" cy="26" r="6" fill="#3fb950"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace"><text x="600" y="32" text-anchor="middle" font-size="14" fill="#8b949e">everysoftware@github: ~</text>
+<text x="54" y="108" font-size="21" fill="#7ee787">$ whoami</text><text x="54" y="170" font-size="46" font-weight="700" fill="#f0f6fc">Ivan Stasevich</text>
+<text x="56" y="213" font-size="23" fill="#58a6ff">Python Backend Developer</text>
+<text x="56" y="263" font-size="17" fill="#c9d1d9">Fintech / High-load systems / Identity &amp; Access</text>
+<text x="56" y="323" font-size="18" fill="#7ee787">$ building things that work</text><rect x="367" y="306" width="11" height="22" fill="#7ee787"><animate attributeName="opacity" values="1;0;1" dur="1.6s" repeatCount="indefinite"/></rect></g>
+<g fill="none" stroke="#58a6ff" stroke-width="3" opacity=".55"><path d="m973 139-48 48 48 48m100-96 48 48-48 48m-24-116-43 136"/></g></svg>
