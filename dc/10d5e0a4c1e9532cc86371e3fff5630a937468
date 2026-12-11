@@ -1,0 +1,21 @@
+README.md
+  s_7c56b02ad8776c::t_126c1dac871df9 8,19-20
+assets/fastid-website-badge.svg
+  s_7c56b02ad8776c::t_cd30ce26071509 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dc10d5e0a4c1e9532cc86371e3fff5630a937468",
+  "prompts": {},
+  "sessions": {
+    "s_7c56b02ad8776c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2646a-9565-7251-8a3f-ec7f662d7b3f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
