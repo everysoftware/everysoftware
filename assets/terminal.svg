@@ -1,38 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
-  <title id="title">Ivan Stasevich — Python Backend Developer</title>
-  <desc id="desc">Terminal banner with a cyan-to-violet border. Fintech, high-load systems, and identity and access.</desc>
-  <defs>
-    <linearGradient id="background" x2="1" y2="1">
-      <stop stop-color="#08192E"/>
-      <stop offset=".55" stop-color="#121739"/>
-      <stop offset="1" stop-color="#341865"/>
-    </linearGradient>
-    <linearGradient id="accent">
-      <stop stop-color="#22D3EE"/>
-      <stop offset=".54" stop-color="#818CF8"/>
-      <stop offset="1" stop-color="#D946EF"/>
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#C4B5FD" stroke-opacity=".13"/>
-    </pattern>
-    <clipPath id="frame"><rect x="1" y="1" width="1198" height="268" rx="18"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="270" fill="url(#background)"/>
-    <rect width="1200" height="270" fill="url(#grid)"/>
-    <path d="M0 47H1200" stroke="#A5B4FC" stroke-opacity=".28"/>
-    <circle cx="27" cy="24" r="5" fill="#FB7185"/>
-    <circle cx="45" cy="24" r="5" fill="#FBBF24"/>
-    <circle cx="63" cy="24" r="5" fill="#34D399"/>
-    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
-      <text x="600" y="30" text-anchor="middle" font-size="16" fill="#C7D2FE">everysoftware@github: ~</text>
-      <text x="48" y="96" font-size="22" fill="#67E8F9">$ whoami</text>
-      <rect x="162" y="77" width="10" height="22" rx="2" fill="#67E8F9"/>
-      <text x="46" y="158" font-size="56" font-weight="700" fill="#F8FAFC">Ivan Stasevich</text>
-      <text x="48" y="201" font-size="27" fill="#A5F3FC">Python Backend Developer</text>
-      <text x="48" y="240" font-size="21" fill="#DDD6FE">Fintech / High-load systems / Identity &amp; Access</text>
-    </g>
-    <path d="m952 108-43 43 43 43m86-86 43 43-43 43m-24-103-36 120" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <rect x="1" y="1" width="1198" height="268" rx="18" fill="none" stroke="url(#accent)" stroke-width="2"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<title id="title">Ivan Stasevich — Python Backend Developer</title>
+<desc id="desc">A dark terminal window introducing everysoftware. Python, FastAPI, identity and access, observability.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#172534"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#58a6ff" stroke-opacity=".06"/></pattern></defs>
+<rect width="1200" height="380" rx="18" fill="url(#bg)"/><rect width="1200" height="380" rx="18" fill="url(#grid)"/>
+<path d="M0 52H1200" stroke="#30363d"/><circle cx="30" cy="26" r="6" fill="#ff7b72"/><circle cx="52" cy="26" r="6" fill="#e3b341"/><circle cx="74" cy="26" r="6" fill="#3fb950"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace"><text x="600" y="32" text-anchor="middle" font-size="14" fill="#8b949e">everysoftware@github: ~</text>
+<text x="54" y="108" font-size="21" fill="#7ee787">$ whoami</text><text x="54" y="170" font-size="46" font-weight="700" fill="#f0f6fc">Ivan Stasevich</text>
+<text x="56" y="213" font-size="23" fill="#58a6ff">Python Backend Developer</text>
+<text x="56" y="263" font-size="17" fill="#c9d1d9">Fintech / High-load systems / Identity &amp; Access</text>
+<text x="56" y="323" font-size="18" fill="#7ee787">$ building things that work</text><rect x="367" y="306" width="11" height="22" fill="#7ee787"><animate attributeName="opacity" values="1;0;1" dur="1.6s" repeatCount="indefinite"/></rect></g>
+<g fill="none" stroke="#58a6ff" stroke-width="3" opacity=".55"><path d="m973 139-48 48 48 48m100-96 48 48-48 48m-24-116-43 136"/></g></svg>
