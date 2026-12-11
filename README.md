@@ -3,24 +3,24 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/evsoft/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" /></a>
-  <a href="https://taplink.cc/evsoft"><img alt="Contact" src="https://img.shields.io/badge/Contact-147D72?style=flat-square&amp;logo=linktree&amp;logoColor=white" /></a>
-  <a href="https://github.com/everysoftware?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-25354A?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/evsoft/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ivan%20Stasevich-2860B9?style=for-the-badge&amp;labelColor=505050&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <a href="https://taplink.cc/evsoft"><img alt="Contact" src="https://img.shields.io/badge/Contact-Taplink-7552EF?style=for-the-badge&amp;labelColor=505050&amp;logo=linktree&amp;logoColor=white" /></a>
+  <a href="https://github.com/everysoftware?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/GitHub-Repositories-30363D?style=for-the-badge&amp;labelColor=505050&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
 I’ve spent 5+ years building asynchronous Python services for payments, blockchain analytics, and identity and access management.
 
 That work informs **[FastID](https://github.com/everysoftware/fastid)**, the open-source identity platform I build with FastAPI. It supports OAuth 2.0, OpenID Connect, SSO, and role-based access control.
 
-[![Documentation](https://img.shields.io/badge/Documentation-147D72?style=flat-square&logo=readthedocs&logoColor=white)](https://everysoftware.github.io/fastid/)
-[![Python SDK](https://img.shields.io/badge/Python%20SDK-275C83?style=flat-square&logo=python&logoColor=white)](https://github.com/everysoftware/fastid-client)
-[![Benchmarks](https://img.shields.io/badge/Benchmarks-25354A?style=flat-square)](https://github.com/everysoftware/fastid-benchmark)
+[![Documentation](https://img.shields.io/badge/Docs-FastID-147D72?style=for-the-badge&labelColor=505050&logo=readthedocs&logoColor=white)](https://everysoftware.github.io/fastid/)
+[![Python SDK](https://img.shields.io/badge/SDK-Python-275C83?style=for-the-badge&labelColor=505050&logo=python&logoColor=white)](https://github.com/everysoftware/fastid-client)
+[![Benchmarks](https://img.shields.io/badge/FastID-Benchmarks-52677B?style=for-the-badge&labelColor=505050)](https://github.com/everysoftware/fastid-benchmark)
 
 I also share Python examples for software design, algorithms, and backend development.
 
-[![Design Patterns](https://img.shields.io/badge/Design%20Patterns-25354A?style=flat-square&logo=github&logoColor=white)](https://github.com/everysoftware/design-patterns)
-[![DSA Notebook](https://img.shields.io/badge/DSA%20Notebook-25354A?style=flat-square&logo=github&logoColor=white)](https://github.com/everysoftware/dsa-notebook)
-[![Netflix FastAPI Template](https://img.shields.io/badge/Netflix%20FastAPI%20Template-25354A?style=flat-square&logo=github&logoColor=white)](https://github.com/everysoftware/netflix-fastapi-template)
+[![Design Patterns](https://img.shields.io/badge/Python-Design%20Patterns-52677B?style=for-the-badge&labelColor=505050&logo=python&logoColor=white)](https://github.com/everysoftware/design-patterns)
+[![DSA Notebook](https://img.shields.io/badge/Python-DSA%20Notebook-52677B?style=for-the-badge&labelColor=505050&logo=python&logoColor=white)](https://github.com/everysoftware/dsa-notebook)
+[![Netflix FastAPI Template](https://img.shields.io/badge/FastAPI-Netflix%20Template-147D72?style=for-the-badge&labelColor=505050&logo=fastapi&logoColor=white)](https://github.com/everysoftware/netflix-fastapi-template)
 
 ### Tech stack
 
@@ -37,4 +37,4 @@ I also share Python examples for software design, algorithms, and backend develo
 ![Ruff](https://img.shields.io/badge/Ruff-161b22?style=flat-square&logo=ruff&logoColor=D7FF64)
 ![pytest](https://img.shields.io/badge/pytest-161b22?style=flat-square&logo=pytest&logoColor=white)
 
-[![Full technology stack](https://img.shields.io/badge/Full%20technology%20stack-147D72?style=flat-square)](./TECH_STACK.md)
+[![Full technology stack](https://img.shields.io/badge/Tech%20stack-Full%20list-147D72?style=for-the-badge&labelColor=505050)](./TECH_STACK.md)
