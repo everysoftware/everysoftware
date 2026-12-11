@@ -49,6 +49,18 @@ The ecosystem includes a **[Python SDK](https://github.com/everysoftware/fastid-
 
 ### `~ $ echo $STACK`
 
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=ffd343)
+![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Redis](https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=FF4438)
+![Kafka](https://img.shields.io/badge/Kafka-161b22?style=flat-square&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=326CE5)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-161b22?style=flat-square&logo=opentelemetry&logoColor=F5A800)
+
+<details>
+<summary>Full technology stack</summary>
+
 **Python & backend**
 
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=ffd343)
@@ -174,9 +186,6 @@ Microservices · High-load systems · REST APIs · DDD · OAuth 2.0 · OpenID Co
 ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-161b22?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-161b22?style=flat-square&logo=css&logoColor=white)
-
-<details>
-<summary>🧰 More tools & engineering experience</summary>
 
 **AI-assisted development**
 
