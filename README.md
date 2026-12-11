@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/evsoft/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ivan%20Stasevich-2860B9?style=for-the-badge&amp;labelColor=505050&amp;logo=linkedin&amp;logoColor=white" /></a>
-  <a href="https://taplink.cc/evsoft"><img alt="Support" src="https://img.shields.io/badge/Support-Taplink-7552EF?style=for-the-badge&amp;labelColor=505050&amp;logo=linktree&amp;logoColor=white" /></a>
-  <a href="https://github.com/everysoftware?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/GitHub-Repositories-30363D?style=for-the-badge&amp;labelColor=505050&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/evsoft/"><img alt="LinkedIn" src="assets/linkedin-badge.svg" /></a>
+  <a href="https://taplink.cc/evsoft"><img alt="Support" src="assets/support-badge.svg" /></a>
+  <a href="https://getfastid.tizerva.com"><img alt="FastID live demo" src="https://img.shields.io/badge/FastID-Live%20Demo-007D70?style=for-the-badge&amp;labelColor=505050" /></a>
 </p>
 
 I’ve spent 5+ years building asynchronous Python services for payments, blockchain analytics, and identity and access management.
@@ -31,5 +31,8 @@ I’ve spent 5+ years building asynchronous Python services for payments, blockc
 ![uv](https://img.shields.io/badge/uv-5E3CAD?style=flat&logo=uv&logoColor=white)
 ![Ruff](https://img.shields.io/badge/Ruff-456300?style=flat&logo=ruff&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-18678D?style=flat&logo=pytest&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-9A2634?style=flat&logo=sqlalchemy&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-AD411F?style=flat&logo=prometheus&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-275A9F?style=flat&logo=githubactions&logoColor=white)
 
-[Full technology stack](./TECH_STACK.md)
+[See more](./TECH_STACK.md)
