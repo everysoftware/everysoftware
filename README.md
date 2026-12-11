@@ -16,8 +16,8 @@ I’ve been building open-source software since 2015, starting with developer to
 - **[Design Patterns](https://github.com/everysoftware/design-patterns)** — Python examples of design principles, GoF patterns, and enterprise and concurrency patterns.
 - **[DSA Notebook](https://github.com/everysoftware/dsa-notebook)** — data structures, algorithms, and interview problems with explanations and Python solutions.
 - **[Netflix FastAPI Template](https://github.com/everysoftware/netflix-fastapi-template)** — an example streaming-service backend with PostgreSQL, Redis, and JWT authentication.
-- **[DevelStudio XL](https://github.com/every-soft/develstudio-xl)** (2018–2021) — lead developer of an unofficial PHP DevelStudio update with single-executable builds, a revamped code editor, and restored debugging. [Changelog](https://github.com/every-soft/develstudio-xl/blob/main/history.txt) · [2021 release notes](https://github.com/every-soft/develstudio-xl/blob/main/history.docx)
-- **[DevelStudio Aero Edition (AE)](https://vk.ru/topic-106511076_35827524?offset=0)** (2015–2017) — lead developer of a PHP DevelStudio community edition with an expanded component library, editor search and formatting, and more reliable builds and backups.
+- **[DevelStudio XL](https://github.com/every-soft/develstudio-xl)** (2018–2021) — an unofficial PHP DevelStudio update with single-executable builds, a revamped code editor, and restored debugging. [Changelog](https://github.com/every-soft/develstudio-xl/blob/main/history.txt) · [2021 release notes](https://github.com/every-soft/develstudio-xl/blob/main/history.docx)
+- **[DevelStudio Aero Edition (AE)](https://vk.ru/topic-106511076_35827524?offset=0)** (2015–2017) — a PHP DevelStudio community edition with an expanded component library, editor search and formatting, and more reliable builds and backups.
 
 ## Technical skills
 
