@@ -13,14 +13,6 @@ I’ve spent 5+ years building asynchronous Python services for payments, blockc
 ## Selected projects
 
 - **[FastID](https://github.com/everysoftware/fastid)** — a self-hosted identity provider with OAuth 2.0, OpenID Connect, passkeys, TOTP-based MFA, and an admin panel for roles, login providers, and branding.
-
-  [![FastID documentation](https://img.shields.io/badge/Docs-FastID-147D72?style=for-the-badge&labelColor=505050&logo=readthedocs&logoColor=white)](https://fastid.tizerva.com/)
-  [![Live demo](https://img.shields.io/badge/Try-Live%20Demo-7552EF?style=for-the-badge&labelColor=505050)](https://getfastid.tizerva.com)
-  [![OAuth playground](https://img.shields.io/badge/OAuth-Playground-275C83?style=for-the-badge&labelColor=505050)](https://playfastid.tizerva.com)  
-  [![Latest FastID release](https://img.shields.io/badge/GitHub-Latest%20Release-30363D?style=for-the-badge&labelColor=505050&logo=github&logoColor=white)](https://github.com/everysoftware/fastid/releases/latest)
-  [![Python SDK](https://img.shields.io/badge/SDK-Python-275C83?style=for-the-badge&labelColor=505050&logo=python&logoColor=white)](https://github.com/everysoftware/fastid-client)
-  [![Performance benchmarks](https://img.shields.io/badge/FastID-Benchmarks-52677B?style=for-the-badge&labelColor=505050)](https://fastid.tizerva.com/performance/)
-
 - **[Design Patterns](https://github.com/everysoftware/design-patterns)** — Python examples of design principles, GoF patterns, and enterprise and concurrency patterns.
 - **[DSA Notebook](https://github.com/everysoftware/dsa-notebook)** — data structures, algorithms, and interview problems with explanations and Python solutions.
 - **[Netflix FastAPI Template](https://github.com/everysoftware/netflix-fastapi-template)** — an example streaming-service backend with PostgreSQL, Redis, and JWT authentication.
@@ -40,4 +32,4 @@ I’ve spent 5+ years building asynchronous Python services for payments, blockc
 ![Ruff](https://img.shields.io/badge/Ruff-456300?style=flat&logo=ruff&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-18678D?style=flat&logo=pytest&logoColor=white)
 
-[![Full technology stack](https://img.shields.io/badge/Tech%20stack-Full%20list-147D72?style=for-the-badge&labelColor=505050)](./TECH_STACK.md)
+[Full technology stack](./TECH_STACK.md)
