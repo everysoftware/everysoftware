@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/evsoft/"><img alt="LinkedIn" src="assets/linkedin-badge.svg?v=2" width="102" height="28" /></a>
   <a href="https://taplink.cc/evsoft"><img alt="Support" src="assets/support-badge.svg?v=2" width="100" height="28" /></a>
-  <a href="https://getfastid.tizerva.com"><img alt="FastID live demo" src="assets/fastid-demo-badge.svg" width="157" height="28" /></a>
+  <a href="https://fastid.tizerva.com/"><img alt="FastID website" src="assets/fastid-website-badge.svg" width="103" height="28" /></a>
 </p>
 
 I’ve been building open-source software since 2015, starting with developer tools for Windows. That’s more than a decade of open-source work, from desktop tooling to FastID. For the past 5+ years, I’ve focused on asynchronous Python services for payments, blockchain analytics, and identity and access management.
@@ -16,8 +16,8 @@ I’ve been building open-source software since 2015, starting with developer to
 - **[Design Patterns](https://github.com/everysoftware/design-patterns)** — Python examples of design principles, GoF patterns, and enterprise and concurrency patterns.
 - **[DSA Notebook](https://github.com/everysoftware/dsa-notebook)** — data structures, algorithms, and interview problems with explanations and Python solutions.
 - **[Netflix FastAPI Template](https://github.com/everysoftware/netflix-fastapi-template)** — an example streaming-service backend with PostgreSQL, Redis, and JWT authentication.
-- **[DevelStudio XL](https://github.com/every-soft/develstudio-xl)** (since 2018) — my unofficial update to Dmitry Zayceff’s PHP DevelStudio, an IDE for building Windows desktop apps in PHP. I extended the visual component library with Delphi controls, reworked parts of the IDE, and added a build option to bundle an app into a single executable. [Changelog](https://github.com/every-soft/develstudio-xl/blob/main/history.txt)
-- **DevelStudio AE** (2015–2017) — my earlier community build based on PHP DevelStudio 3.0 Beta 2. Across four public betas, I worked on the code editor, project backups, and build stability. Beta 4 added search and replace to the editor and an option to create backups manually. [Archived release notes](https://develstudio1.rssing.com/chan-13114384/all_p281.html)
+- **[DevelStudio XL](https://github.com/every-soft/develstudio-xl)** (2018–2021) — my unofficial update to Dmitry Zayceff’s PHP DevelStudio, an IDE for building Windows desktop apps in PHP. I expanded the visual component library and added single-executable packaging. The 2021 release reworked code formatting and completion, restored debug mode, fixed several PHP extensions, and made it possible to reopen supported compiled projects in the IDE. [Early changelog](https://github.com/every-soft/develstudio-xl/blob/main/history.txt) · [2021 release notes](https://github.com/every-soft/develstudio-xl/blob/main/history.docx)
+- **DevelStudio Aero Edition (AE)** (2015–2017) — my earlier community build of PHP DevelStudio. It expanded the visual component library, introduced component installation without restarting the IDE, and added search, replace, and formatting to the PHP editor. Later betas made rebuilds retain enabled PHP modules and added manual backups and duplicate-backup detection. [Full changelog on VK](https://vk.ru/topic-106511076_35827524?offset=0)
 
 ## Technical skills
 
