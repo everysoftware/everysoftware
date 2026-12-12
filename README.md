@@ -17,7 +17,7 @@ I’ve been building open-source software since 2015, starting with developer to
 - **[DSA Notebook](https://github.com/everysoftware/dsa-notebook)** - data structures, algorithms, and interview problems with explanations and Python solutions.
 - **[Netflix FastAPI Template](https://github.com/everysoftware/netflix-fastapi-template)** - an example streaming-service backend with PostgreSQL, Redis, and JWT authentication.
 - **[DevelStudio XL](https://github.com/everysoftware/develstudio-xl)** (2018-2021) - the continuation of DevelStudio AE: a visual PHP IDE for Windows with single-executable builds, an improved code editor, and restored debugging. [Changelog](https://github.com/everysoftware/develstudio-xl/blob/master/CHANGELOG.md) · [Beta 4](https://github.com/everysoftware/develstudio-xl/releases/tag/v3.4.0.0)
-- **[DevelStudio Aero Edition (AE)](https://github.com/everysoftware/develstudio-ae)** (2015-2017) - my earlier Windows PHP IDE build, based on DevelStudio 3.0.2.0 (Beta 2) and SoulEngine, with an expanded component library, editor tools, and improved builds and backups. [Changelog](https://github.com/everysoftware/develstudio-ae/blob/master/CHANGELOG.md) · [Beta 4](https://github.com/everysoftware/develstudio-ae/releases/tag/v3.2.0.4) · [Community](https://t.me/develstudio_xl)
+- **[DevelStudio Aero Edition (AE)](https://github.com/everysoftware/develstudio-ae)** (2015-2017) - an earlier Windows PHP IDE build, based on DevelStudio 3.0.2.0 (Beta 2) and SoulEngine, with an expanded component library, editor tools, and improved builds and backups. [Changelog](https://github.com/everysoftware/develstudio-ae/blob/master/CHANGELOG.md) · [Beta 4](https://github.com/everysoftware/develstudio-ae/releases/tag/v3.2.0.4)
 
 ## Technical skills
 
